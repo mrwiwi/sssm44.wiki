@@ -75,7 +75,7 @@ Seule une incapacité à joindre le Médecin Régulateur Urgentiste (MRU) entrai
 
 L’infirmier sapeur-pompier applique et respecte la prescription médicale telle qu’elle est écrite dans le PISU sans modification ou interprétation. Le médecin régulateur décide de la poursuite, de l'adaptation ou de l'arrêt du PISU. L’infirmier demande au MRU un complément d’information chaque fois qu’il le juge utile.
 Si l’infirmier a un doute sur la prescription, il la vérifie auprès du MRU, ou en cas d’impossibilité ou de doute persistant auprès du Médecin d’Astreinte Départementale, en passant par le CODIS.
-En cas d’impossibilité de vérification et/ou de risques manifestes et imminents pour la santé de la victime, il adopte, en vertu de ses compétences propres, l’attitude qui permet de préserver au mieux la santé de la victime et ne fait prendre à cette dernière aucun risque injustifié. 
+En cas d’impossibilité de vérification et/ou de risques manifestes et imminents pour la santé de la victime, il adopte, en vertu de ses compétences propres, l’attitude qui permet de préserver au mieux la santé de la victime et ne fait prendre à cette dernière aucun risque injustifié.
 Comme le stipule l’article R4312-10 du CSP issu du code de déontologie des infirmiers :
-« L’infirmier ne doit pas, sauf circonstances exceptionnelles, entreprendre ou poursuivre des soins dans des domaines qui dépassent ses connaissances, son expérience, ses compétences ou les moyens dont il dispose. » 
+_« L’infirmier ne doit pas, sauf circonstances exceptionnelles, entreprendre ou poursuivre des soins dans des domaines qui dépassent ses connaissances, son expérience, ses compétences ou les moyens dont il dispose. » _
 
